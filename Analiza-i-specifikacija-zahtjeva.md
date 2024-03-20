@@ -61,3 +61,61 @@ Obrazloženje | dadada
 Način provjere | fasfa
 Prioritet [1-5] | 1
 Izvor/Porijeklo | dasfsf
+
+Identifikator | FZ-2
+-|-
+Zahtjev | dada
+Obrazloženje | dadada
+Način provjere | fasfa
+Prioritet [1-5] | 1
+Izvor/Porijeklo | dasfsf
+
+Identifikator | FZ-3
+-|-
+Zahtjev | dada
+Obrazloženje | dadada
+Način provjere | fasfa
+Prioritet [1-5] | 1
+Izvor/Porijeklo | dasfsf
+
+Identifikator | FZ-4
+-|-
+Zahtjev | dada
+Obrazloženje | dadada
+Način provjere | fasfa
+Prioritet [1-5] | 1
+Izvor/Porijeklo | dasfsf
+
+Identifikator | FZ-5
+-|-
+Zahtjev | dada
+Obrazloženje | dadada
+Način provjere | fasfa
+Prioritet [1-5] | 1
+Izvor/Porijeklo | dasfsf
+
+Identifikator | FZ-6
+-|-
+Zahtjev | dada
+Obrazloženje | dadada
+Način provjere | fasfa
+Prioritet [1-5] | 1
+Izvor/Porijeklo | dasfsf
+
+Identifikator | FZ-7
+-|-
+Zahtjev | dada
+Obrazloženje | dadada
+Način provjere | fasfa
+Prioritet [1-5] | 1
+Izvor/Porijeklo | dasfsf
+
+Identifikator | FZ-8
+-|-
+Zahtjev | dada
+Obrazloženje | dadada
+Način provjere | fasfa
+Prioritet [1-5] | 1
+Izvor/Porijeklo | dasfsf
+
+## 3.1 Dinamika realizacije softvera
