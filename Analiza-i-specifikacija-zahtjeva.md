@@ -54,3 +54,10 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 
 # 3. Funkcionalni zahtjevi
 
+Identifikator | FZ-1
+-|-
+Zahtjev | dada
+Obrazloženje | dadada
+Način provjere | fasfa
+Prioritet [1-5] | 1
+Izvor/Porijeklo | dasfsf
