@@ -65,7 +65,7 @@ Izvor/Porijeklo | Developer tim aplikacije
 
 Identifikator | FZ-2
 -|-
-Zahtjev | Sustav će omogućiti pacijentima odabir i pretplatu na jednu od ponuđenih zdravstvenih usluga, pregled na koju su uslugu točno pretplaćeni te 
+Zahtjev | Sustav će omogućiti pacijentima odabir i pretplatu na jednu od ponuđenih zdravstvenih usluga, pregled na koju su uslugu točno pretplaćeni 
 Obrazloženje | Pacijenti odmah čim se ulogiraju u aplikaciju imati će odmah prikazane ponuđene zdravstvene usluge. Pacijentima će biti omogućena fleksibilnost u odabiru paketa koji najbolje odgovaraju njihovim potrebama i financijskim mogućnostima.
 Način provjere | Nakon što se pacijenti ulogiraju u aplikaciju trebaju odabrati jedan od ponuđenih medicinskih usluga te dovršiti plaćanje odabrane usluge. Nakon plaćanja pacijent bi trebao vidjeti na koju je točno uslugu pretplaćen.
 Prioritet [1-5] | 2
@@ -81,10 +81,10 @@ Izvor/Porijeklo | Developer tim aplikacije
 
 Identifikator | FZ-4
 -|-
-Zahtjev | Sustav će omogućiti korisnicima pregled vlastitih medicinskih podataka, uključujući povijest bolesti, alergije, lijekove i laboratorijske nalaze
+Zahtjev | Sustav će omogućiti pacijentima pregled vlastitih zahtjeva za pregled, pregled medicinskih podataka, uključujući povijest bolesti, alergije, lijekove i laboratorijske nalaze
 Obrazloženje | Pacijentima koji se uspješno prijave u aplikaciju pomoću korisničkog imena i lozinke će odmah na početnom ekranu moći vidjeti vlastito zdravstveno stanje uključujući povijest bolesti, alergije, lijekove i laboratorijske nalaze. Moći će vidjeti svoje zahtjeve za pregledom te u njima čitati preporuke, savjete svoga liječnika. 
 Način provjere | Trebalo bi se uspješno prijaviti u sustav sa korisničkim imenom i lozinkom nakon toga bi na početnom ekranu trebali vidjeti vlastito zdravstveno stanje uključujući povijest bolesti, alergije, lijekove, laboratorijske nalaze te vidjeti svoje zahtjeve za pregledom te u njima čitati preporuke, savjete svoga liječnika. 
-Prioritet [1-5] | 1
+Prioritet [1-5] | 3
 Izvor/Porijeklo | Developer tim aplikacije
 
 Identifikator | FZ-5
@@ -108,7 +108,7 @@ Identifikator | FZ-7
 -|-
 Zahtjev | Sustav će omogućiti developer timu aplikacije da ispišu statističke podatke korištenja pojedine medicinske usluge 
 Obrazloženje | Developer tim aplikacije ima uvid u sve aspekte same aplikacije te će moći vidjeti koliko korisnika koristi koju medicinsku uslugu.
-Način provjere | Član developer tima bi se trebao prijaviti u aplikaciju preko admin korisničkog imena i admin lozinke, nakon čega bi trebao vidjeti koju od ponuđenih medicinskih usluga ima svaki od korisnika. 
+Način provjere | Član developer tima bi se trebao prijaviti u aplikaciju preko admin korisničkog imena i admin lozinke, nakon čega bi trebao vidjeti koju od ponuđenih medicinskih usluga ima svaki od korisnika. Također će moći vidjeti sam graf koji će prikazati koliko korisnika koristi koju medicinsku uslugu.
 Prioritet [1-5] | 2
 Izvor/Porijeklo | Developer tim aplikacije
 
@@ -121,3 +121,31 @@ Prioritet [1-5] | 3
 Izvor/Porijeklo | Developer tim aplikacije
 
 ## 3.1 Dinamika realizacije softvera
+U inicijalnoj verziji softvera bit će realizirani oni zahtjevi s najvećim prioritetom, a to su:
+
+* FZ-1 - Sustav će omogućiti prijavu liječnicima i pacijentima
+* FZ-2 - Sustav će omogućiti pacijentima odabir i pretplatu na jednu od ponuđenih zdravstvenih usluga, pregled na koju su uslugu točno pretplaćeni
+* FZ-3 - Sustav će omogućit pacijentima odabir jednog od dostupnih i ugovorenih liječnika te mogućnost slanja zahtjeva za pregled svome liječniku
+* FZ-5 - Sustav će omogućiti liječnicima da vide koga imaju za pacijenta te pregled njihovih osobnih i medicinskih podataka
+* FZ-6 - Sustav će omogućiti liječnicima da uređuju i pregledavaju sve zahtjeve za pregled na temelju rezultata nalaza i razgovora sa pacijentom
+* FZ-7 - Sustav će omogućiti developer timu aplikacije da ispišu statističke podatke korištenja pojedine medicinske usluge 
+
+<br>U narednim verzijama planirano je ostvarenje preostalih zahtjeva:
+
+* FZ-4 - Sustav će omogućiti pacijentima pregled vlastitih zahtjeva za pregled, pregled medicinskih podataka, uključujući povijest bolesti, alergije, lijekove i laboratorijske nalaze
+* FZ-8 - Sustav omogućuje ispis svih zahtjeva za pregled koje je pacijent napravio
+
+# 4. Nefunkcionalni zahtjevi
+
+## 4.1 Izgled softvera
+NFZ-1 – sustav će koristit formalan i korporativan stil
+
+NFZ-2 - sustav će interakciju s korisnikom provoditi preko grafičkog sučelja
+
+## 4.2 Izvođenje softvera i okruženje
+NFZ-3 - sustav treba raditi na računalima s instaliranim Windows 10, IOS, Linux ili novijim operacijskim sustavima
+
+## 4.3 Ostalo
+Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
+
+# 5. Skice
