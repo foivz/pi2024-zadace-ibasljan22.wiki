@@ -22,7 +22,7 @@ Danas zbog brzog tempa te mnogo obveza čovjek zanemari određene stvari u svome
 1. “830-1998 - IEEE Recommended Practice for Software Requirements Specifications.” IEEE, 1998. [Online]. Available: http://ieeexplore.ieee.org/servlet/opac?punumber=5841
 
 ## 1.5 Struktura dokumenta
-U poglavlju 2. MyDoc stavljamo u kontekst i opisujemo interakciju s korisnicima ali i drugim sustavima, softverskim rješenjima, hardverom, i komunikacijskim tehnologijama. Zatim, na sažet način opisujemo osnovne funkcije koje će Evaluation Manager izvršavati, karakteristike korisnika koji će koristiti softver, te ograničenja koja mogu utjecati na sam razvoj softverskog rješenja.
+U poglavlju 2. MyDoc stavljamo u kontekst i opisujemo interakciju s korisnicima ali i drugim sustavima, softverskim rješenjima, hardverom, i komunikacijskim tehnologijama. Zatim, na sažet način opisujemo osnovne funkcije koje će MyDoc izvršavati, karakteristike korisnika koji će koristiti softver, te ograničenja koja mogu utjecati na sam razvoj softverskog rješenja.
 <br><br>U poglavlju 3. definirani su funkcionalni zahtjevi za softversko rješenje na onoj razini kako bi dizajneri i programeri mogli započeti s osmišljavanjem i implementacijom rješenja, a testeri osmislili testne slučajeve.
 <br><br>U poglavlju 4. definirani su nefunkcionalni zahtjevi za softversko rješenje koji služe dizajnerima i programerima kao predložak u kojem smjeru razvijati softver.
 <br><br>U poglavlju 5. prikazan je wireframe grafičkog sučelja MyDoc koji prikazuje način interakcije korisnika s MyDoc.
