@@ -35,14 +35,14 @@ Naša aplikacija "MyDoc" predstavlja inovativno softversko rješenje u kontekstu
 ## 2.2 Funkcije proizvoda
 Korisnik koji se prijavi putem korisničkog imena i lozinke ima mogučnost odabrati jedan od 6 različitih usluga. Te usluge su: health basic, health advanced, health premium, konzultacije sa liječnikom opće prakse, usluga mobilnog vađenja krvi i izlazak na lokaciju korisnika. Svaka usluga ima svoju cijenu. Aplikacija će imati mogućnost pregleda dostupnih ugovorenih liječnika što će pružati korisnicima mogućnost pregleda profila i dostupnosti liječnika opće prakse i specijalista te odabir onog koji im najbolje odgovara. Aplikacija će imati mogućnost slanja obavijesti direktno na mail korisnika.
 
-<br>Korisnik će imati mogučnost pregleda medicinske povijesti. Korisnici će moći pregledati rezultate medicinskih pretraga putem aplikacije te savjetovati se s liječnikom. Korisnici će moći pratiti propisane terapije, postavljanje podsjetnika za uzimanje lijekova te komunikaciju s liječnikom o eventualnim promjenama u terapiji.
+<br>Korisnik će imati mogučnost pregleda medicinske povijesti te će moći vidjeti na koju su uslugu trenutno pretplaćeni. Korisnici će moći pregledati rezultate medicinskih pretraga putem aplikacije te savjetovati se s liječnikom. Korisnici će moći pratiti propisane terapije, postavljanje podsjetnika za uzimanje lijekova te komunikaciju s liječnikom o eventualnim promjenama u terapiji.
 
 <br>Liječnik će imati mogučnost upravljanja medicinskom povijesću korisnika za kojega je zadužen tako da će moći unijeti, pregledati i ažurirati medicinsku povijest, uključujući dijagnoze, terapije i rezultate pretraga korisnika. Liječnici će imati pristup mailu svakog pacijenta tako da mogu poslati link za video poziv. Liječnici će moći uputiti korisnike na specijalističke pretrage ili druge medicinske usluge. 
 
 <br> Bilo kakve poteškoće koje se jave tokom korištenja aplikacije se prosljeđuju developer timu aplikacije.
 
 ## 2.3 Karakteristike korisnika
-Ovo softversko rješenje namijenjeno je na korištenje pacijentima i liječnicima opće medicine. Specifično ciljana skupina pacijenata su studenti, ali je aplikacija namijenjena svim pacijentima koji žele uštediti na vremenu ili zbog udaljenosti od vlastitog liječnika otići na pregled. Pacijenti i liječnici bi trebali biti tehnički pismeni kako bi s lakočom mogli koristiti aplikaciju. Pacijenti i liječnici se razlikuju po samom obrazovanju na temu medicinskog obrazovanja. Od liječnika se očekuje visok stupanj medicinskog  obrazovanja kako bi mogli pomoći pacijentima, a pacijenti će vjerojatno imati slabije medicinsko obrazovanje. Korisnici sa statusom pacijenta će moći gledati svoju medicinsku povijest, svoje terapije te odabrati jednog od ugovorenih i dostupnih liječnika opće prakse. Korisnici sa statusom liječnika opće prakse će moći vidjeti mail od korisnika koji ih odabere te tako će moći slati poruke i linkove na video pozive za svoje pacijente. Liječnici će moči mijenjati medicinsku povijest korisnika, određene terapije, dijagnoze te rezultate raznih pretraga korisnika.
+Ovo softversko rješenje namijenjeno je na korištenje pacijentima i liječnicima opće medicine. Specifično ciljana skupina pacijenata su studenti, ali je aplikacija namijenjena svim pacijentima koji žele uštediti na vremenu ili zbog udaljenosti od vlastitog liječnika otići na pregled. Pacijenti i liječnici bi trebali biti tehnički pismeni kako bi s lakočom mogli koristiti aplikaciju. Pacijenti i liječnici se razlikuju po samom obrazovanju na temu medicinskog obrazovanja. Od liječnika se očekuje visok stupanj medicinskog  obrazovanja kako bi mogli pomoći pacijentima, a pacijenti će vjerojatno imati slabije medicinsko obrazovanje. Korisnici sa statusom pacijenta će moći gledati svoju medicinsku povijest, svoje terapije, odabrati jednu od usluga koje aplikacija nudi te odabrati jednog od ugovorenih i dostupnih liječnika opće prakse. Korisnici sa statusom liječnika opće prakse će moći vidjeti mail od korisnika koji ih odabere te tako će moći slati poruke i linkove na video pozive za svoje pacijente. Liječnici će moči mijenjati medicinsku povijest korisnika, određene terapije, dijagnoze, vidjeti koju uslugu svaki pacijent ima te rezultate raznih pretraga korisnika.
 
 ## 2.4 Ograničenja
 Pošto softversko rješenje MyDoc treba sadržavati medicinsku povijest svojih korisnika ono zapravo zahtjeva integraciju s postojećim informacijskim sustavima u zdravstvenim ustanovama ili drugim povezanim sustavima. Ovo može biti ograničavajuće ako postojeći sustavi nisu kompatibilni ili zahtijevaju složene prilagodbe. Aplikacija radi sa osjetljivim i privatnim medicinskim podacima, nalazima svakog korisnika zbog čega će zahtijevati dodatne mjere sigurnosti i certifikacije kako bi se osiguralo pouzdano i sigurno funkcioniranje aplikacije.
@@ -58,26 +58,26 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 Identifikator | FZ-1
 -|-
 Zahtjev | Sustav će omogučiti prijavu liječnicima i pacijentima
-Obrazloženje | Svaki liječnik i pacijent imati će jedinstveno korisničko ime kojim se prijavljuju uz lozinku koju sami odaberu. Nakon prijave ovisno o ulozi u kojoj se nalazi korisnik, softver će imati različite funkcije za pojedinačnu ulogu. Ako se korisnik prijavi kao pacijent tada će imati sve funkcije koju ima pacijent. Pregledavanje vlastite medicinske povijesti, određenu terapiju, rezultate vlastitih pretraga. Korisnik koji se prijavi kao pacijent također će imati mogućnost odabira nekog od dostupnih i ugovorenih liječnika. Korisnik koji se prijavi kao liječnik opće medicine imat će sve funkcije koje ima liječnik opće medicine nekog pacijenta. Pripadajuće funkcije te uloge su pregled i uređivanje medicinske povijesti pacijenta, uređivanje terapije, rezultate pretraga. Liječnik će moći vidjeti koliko osoba je njega odabralo, moći će vidjeti mail svakog od svojih pacijenata i tako ih kontaktirati vezano uz savjetovanje.
+Obrazloženje | Svaki liječnik i pacijent imati će jedinstveno korisničko ime kojim se prijavljuju uz lozinku koju sami odaberu. Nakon prijave ovisno o ulozi u kojoj se nalazi korisnik, softver će imati različite funkcije za pojedinačnu ulogu. Ako se korisnik prijavi kao pacijent tada će imati sve funkcije koju ima pacijent. Pregledavanje vlastite medicinske povijesti, određenu terapiju, rezultate vlastitih pretraga. Korisnik koji se prijavi kao pacijent također će imati mogućnost odabira nekog od dostupnih i ugovorenih liječnika te nakon odabira unose se ostali podaci o pacijentu kao zdravstvena iskaznica, email za kontakt, broj telefona. Korisnik koji se prijavi kao liječnik opće medicine imat će sve funkcije koje ima liječnik opće medicine nekog pacijenta. Pripadajuće funkcije te uloge su pregled i uređivanje medicinske povijesti pacijenta, uređivanje terapije, rezultate pretraga. Liječnik će trebati unijeti svoj email, broj telefona, radno mjesto. Liječnik će moći vidjeti koliko osoba je njega odabralo, moći će vidjeti mail svakog od svojih pacijenata i tako ih kontaktirati vezano uz savjetovanje.
 Način provjere | Upis ispravnih korisničkih podataka treba omogućiti prijavu u sustav i daljni rad u sustavu, ovisno o korisniku koji se prijavljuje, pacijent ili liječnik opće medicine.
 Prioritet [1-5] | 1
 Izvor/Porijeklo | Developer tim aplikacije
 
 Identifikator | FZ-2
 -|-
-Zahtjev | dada
-Obrazloženje | dadada
-Način provjere | fasfa
-Prioritet [1-5] | 1
-Izvor/Porijeklo | dasfsf
+Zahtjev | Sustav će omogučiti pacijentima odabir i pretplatu na jednu od ponuđenih zdravstvenih usluga te pregled na koju su uslugu točno pretplaćeni
+Obrazloženje | Pacijenti odmah čim se ulogiraju u aplikaciju imati će odmah prikazane ponuđene zdravstvene usluge. Pacijentima će biti omogućena fleksibilnost u odabiru paketa koji najbolje odgovaraju njihovim potrebama i financijskim mogućnostima.
+Način provjere | Nakon što se pacijenti ulogiraju u aplikaciju trebaju odabrati jedan od ponuđenih medicinskih usluga te dovršiti plaćanje odabrane usluge. Nakon plaćanja pacijent bi trebao vidjeti na koju je točno uslugu pretplaćen
+Prioritet [1-5] | 2
+Izvor/Porijeklo | Developer tim aplikacije
 
 Identifikator | FZ-3
 -|-
-Zahtjev | dada
-Obrazloženje | dadada
-Način provjere | fasfa
+Zahtjev | Sustav će omogućiti korisnicima pregled vlastitih medicinskih podataka, uključujući povijest bolesti, alergije, lijekove i laboratorijske nalaze
+Obrazloženje | Pacijentima koji se uspješno prijave u aplikaciju pomoću korisničkog imena i lozinke će odmah na početnom ekranu moći vidjeti vlastito zdravstveno stanje uključujući povijest bolesti, alergije, lijekove i laboratorijske nalaze. 
+Način provjere | Trebalo bi se uspješno prijaviti u sustav sa korisničkim imenom i lozinkom nakon toga bi na početnom ekranu trebali vidjeti vlastito zdravstveno stanje uključujući povijest bolesti, alergije, lijekove i laboratorijske nalaze.
 Prioritet [1-5] | 1
-Izvor/Porijeklo | dasfsf
+Izvor/Porijeklo | Developer tim aplikacije
 
 Identifikator | FZ-4
 -|-
@@ -85,7 +85,7 @@ Zahtjev | dada
 Obrazloženje | dadada
 Način provjere | fasfa
 Prioritet [1-5] | 1
-Izvor/Porijeklo | dasfsf
+Izvor/Porijeklo | Developer tim aplikacije
 
 Identifikator | FZ-5
 -|-
@@ -93,7 +93,7 @@ Zahtjev | dada
 Obrazloženje | dadada
 Način provjere | fasfa
 Prioritet [1-5] | 1
-Izvor/Porijeklo | dasfsf
+Izvor/Porijeklo | Developer tim aplikacije
 
 Identifikator | FZ-6
 -|-
@@ -101,7 +101,7 @@ Zahtjev | dada
 Obrazloženje | dadada
 Način provjere | fasfa
 Prioritet [1-5] | 1
-Izvor/Porijeklo | dasfsf
+Izvor/Porijeklo | Developer tim aplikacije
 
 Identifikator | FZ-7
 -|-
@@ -109,7 +109,7 @@ Zahtjev | dada
 Obrazloženje | dadada
 Način provjere | fasfa
 Prioritet [1-5] | 1
-Izvor/Porijeklo | dasfsf
+Izvor/Porijeklo | Developer tim aplikacije
 
 Identifikator | FZ-8
 -|-
@@ -117,6 +117,6 @@ Zahtjev | dada
 Obrazloženje | dadada
 Način provjere | fasfa
 Prioritet [1-5] | 1
-Izvor/Porijeklo | dasfsf
+Izvor/Porijeklo | Developer tim aplikacije
 
 ## 3.1 Dinamika realizacije softvera
