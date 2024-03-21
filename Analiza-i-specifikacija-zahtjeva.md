@@ -142,8 +142,8 @@ NFZ-1 – sustav će koristit formalan i korporativan stil
 
 NFZ-2 - sustav će interakciju s korisnikom provoditi preko grafičkog sučelja
 
-## 4.2 Izvođenje softvera i okruženje
-NFZ-3 - sustav treba raditi na računalima s instaliranim Windows 10, IOS, Linux ili novijim operacijskim sustavima
+## 4.2 Sigurnost i privatnost
+NFZ-3 – Sustav će upotrebljavati podatke o studentima u skladu sa odredbama GDPR-a
 
 ## 4.3 Ostalo
 Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
