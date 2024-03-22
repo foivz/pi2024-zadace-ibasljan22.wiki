@@ -63,7 +63,7 @@ Način provjere | Upis ispravnih korisničkih podataka treba omogućiti prijavu 
 Prioritet [1-5] | 1
 Izvor/Porijeklo | Developer tim aplikacije
 
-Identifikator | FZ-3
+Identifikator | FZ-2
 -|-
 Zahtjev | Sustav će omogućiti odabir i pretplatu na jednu od ponuđenih zdravstvenih usluga te pregled na koju su uslugu točno pretplaćeni svakom autentificiranom pacijentu
 Obrazloženje | Pacijenti odmah čim se ulogiraju u aplikaciju imati će odmah prikazane ponuđene zdravstvene usluge. Pacijentima će biti omogućena fleksibilnost u odabiru paketa koji najbolje odgovaraju njihovim potrebama i financijskim mogućnostima.
@@ -71,7 +71,7 @@ Način provjere | Nakon što se pacijenti ulogiraju u aplikaciju trebaju odabrat
 Prioritet [1-5] | 2
 Izvor/Porijeklo | Developer tim aplikacije
 
-Identifikator | FZ-4
+Identifikator | FZ-3
 -|-
 Zahtjev | Sustav će omogućit odabir jednog od dostupnih i ugovorenih liječnika te mogućnost slanja zahtjeva za pregled svome liječniku  svakome autentificiranom pacijentu
 Obrazloženje | Nakon što se pacijent uspješno prijavi u aplikaciju na početnom ekranu će moći vidjeti svoje medicinske podatke, no isto tako će moći vidjeti listu liječnika na kojoj mora odabrati jednoga, a nakon odabira dobiva opciju za stvaranjem novog zahtjeva za pregled u kojem su sadržani medicinski podaci pacijenta.  
@@ -79,7 +79,7 @@ Način provjere | Treba se uspješno prijaviti u aplikaciju te bi se odmah na po
 Prioritet [1-5] | 1
 Izvor/Porijeklo | Developer tim aplikacije
 
-Identifikator | FZ-5
+Identifikator | FZ-4
 -|-
 Zahtjev | Sustav će omogućiti  pregled vlastitih zahtjeva za pregled, pregled medicinskih podataka, uključujući povijest bolesti, alergije, lijekove i laboratorijske nalaze svim autentificiranim pacijentima
 Obrazloženje | Pacijentima koji se uspješno prijave u aplikaciju pomoću korisničkog imena i lozinke će odmah na početnom ekranu moći vidjeti vlastito zdravstveno stanje uključujući povijest bolesti, alergije, lijekove i laboratorijske nalaze. Moći će vidjeti svoje zahtjeve za pregledom te u njima čitati preporuke, savjete svoga liječnika. 
@@ -87,7 +87,7 @@ Način provjere | Trebalo bi se uspješno prijaviti u sustav sa korisničkim ime
 Prioritet [1-5] | 3
 Izvor/Porijeklo | Developer tim aplikacije
 
-Identifikator | FZ-6
+Identifikator | FZ-5
 -|-
 Zahtjev | Sustav će omogućiti liječnicima da vide koga imaju za pacijenta te pregled pacijentovih osobnih i medicinskih podataka 
 Obrazloženje | Nakon što se liječnik prijavi u aplikaciju pomoću korisničkog imena i vlastite lozinke na početnom zaslonu će vidjeti sve pacijenata koji su njega odabrali za svoga liječnika na aplikaciji, a ako odabere nekog od pacijenata onda će mu prikazati osobne i medicinske podatke samog pacijetna.  
@@ -95,7 +95,7 @@ Način provjere | Liječnik bi se trebao uspješno prijaviti u aplikaciju te bi 
 Prioritet [1-5] | 2
 Izvor/Porijeklo | Developer tim aplikacije
 
-Identifikator | FZ-7
+Identifikator | FZ-6
 -|-
 Zahtjev | Sustav će omogućiti uređivanje i pregledavanje svih zahtjeva za pregled na temelju rezultata nalaza i razgovora sa pacijentom svakom autentificiranom liječniku
 Obrazloženje | Liječnici će imati uvid u zahtjev za pregled koji dobije od pacijenta. Moći će uređivati i pisati vlastite bilješke, preporuke na temelju nalaza, pretraga i razgovora sa pacijentom.
@@ -104,7 +104,7 @@ Prioritet [1-5] | 1
 Izvor/Porijeklo | Developer tim aplikacije
 
 
-Identifikator | FZ-8
+Identifikator | FZ-7
 -|-
 Zahtjev | Sustav će omogućiti da ispis statističkih podatka korištenja pojedine medicinske usluge developer timu aplikacije
 Obrazloženje | Developer tim aplikacije ima uvid u sve aspekte same aplikacije te će moći vidjeti koliko korisnika koristi koju medicinsku uslugu.
@@ -112,7 +112,7 @@ Način provjere | Član developer tima bi se trebao prijaviti u aplikaciju preko
 Prioritet [1-5] | 2
 Izvor/Porijeklo | Developer tim aplikacije
 
-Identifikator | FZ-9
+Identifikator | FZ-8
 -|-
 Zahtjev | Sustav omogućuje ispis svih zahtjeva za pregled koje je pacijent napravio
 Obrazloženje | Pacijent nakon što se uspješno prijavi u aplikaciju će na početnom zaslonu moći vidjeti svoje zahjtebe za pregledom te će imati mogućnost ispisa svih svojih zahjteva za pregled pritiskom gumba "ispis" pokraj svakog zahtjeva.
