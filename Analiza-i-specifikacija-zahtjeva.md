@@ -151,3 +151,15 @@ Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
 # 5. Skice
 
 [![FZ-1](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/15b6878c1a3a7b3a77804390f05c88d8.png)](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/15b6878c1a3a7b3a77804390f05c88d8.png)
+
+[![FZ-2](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/9ee31cda1c3df6b601ae5163dec06c7e.png)](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/9ee31cda1c3df6b601ae5163dec06c7e.png)
+
+[![FZ-3](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/00a4d1e9e382292ca898717815584f92.png)](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/00a4d1e9e382292ca898717815584f92.png)
+
+[![FZ-4](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/d9eff1f4f17af8a7402fad1e77bdf07f.png)](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/d9eff1f4f17af8a7402fad1e77bdf07f.png)
+
+[![FZ-5](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/aee9c4eda0d9b7908e0c50ea06986c74.png)](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/aee9c4eda0d9b7908e0c50ea06986c74.png)
+
+[![FZ-6](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/f5ae30627d511cb078a073eab1bcd3ef.png)](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/f5ae30627d511cb078a073eab1bcd3ef.png)
+
+[![FZ-7](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/4e99494bb0d9ea8f042276469de06e74.png)](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/4e99494bb0d9ea8f042276469de06e74.png)
