@@ -149,3 +149,5 @@ NFZ-3 – Sustav će upotrebljavati podatke o studentima u skladu sa odredbama G
 Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
 
 # 5. Skice
+
+[![FZ-1](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/15b6878c1a3a7b3a77804390f05c88d8.png)](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/15b6878c1a3a7b3a77804390f05c88d8.png)
