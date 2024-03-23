@@ -122,7 +122,7 @@ Izvor/Porijeklo | Developer tim aplikacije
 
 Identifikator | FZ-9
 -|-
-Zahtjev | Sustav omogućuje ispis svih zahtjeva za pregled koje je pacijent napravio
+Zahtjev | Sustav omogućuje ispis svih zahtjeva za pregled koje je napravio pacijent 
 Obrazloženje | Pacijent nakon što se uspješno prijavi u aplikaciju će na početnom zaslonu moći vidjeti svoje zahjtebe za pregledom te će imati mogućnost ispisa svih svojih zahjteva za pregled pritiskom gumba "ispis" pokraj svakog zahtjeva.
 Način provjere | Pacijent bi se trebao uspješno prijaviti u aplikaciju, nakon čega bi trebao moći vidjeti svoje zahtjeve i pokraj svakog bi trebao imati gumb "ispis". Trebao bi stisnuti taj gumb i odabrani zahtjev bi se trebao ispisati.
 Prioritet [1-5] | 3
@@ -142,7 +142,7 @@ U inicijalnoj verziji softvera bit će realizirani oni zahtjevi s najvećim prio
 
 * FZ-5 - Sustav će omogućiti pregled vlastitih zahtjeva za pregled, pregled medicinskih podataka, uključujući povijest bolesti, alergije, lijekove i laboratorijske nalaze svim autentificiranim pacijentima
 * FZ-6 - Sustav će omogućiti liječnicima da vide koga imaju za pacijenta te pregled njihovih osobnih i medicinskih podataka
-* FZ-9 - Sustav će omogućiti ispis svih zahtjeva za pregled koje je pacijent napravio
+* FZ-9 - Sustav će omogućiti ispis svih zahtjeva za pregled koje je napravio pacijent 
 
 # 4. Nefunkcionalni zahtjevi
 
