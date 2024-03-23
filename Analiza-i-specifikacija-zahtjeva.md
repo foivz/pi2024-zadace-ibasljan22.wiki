@@ -114,7 +114,7 @@ Izvor/Porijeklo | Developer tim aplikacije
 
 Identifikator | FZ-8
 -|-
-Zahtjev | Sustav će omogućiti da ispis statističkih podatka korištenja pojedine medicinske usluge developer timu aplikacije
+Zahtjev | Sustav će omogućiti ispis statističkih podatka korištenja pojedine medicinske usluge developer timu aplikacije
 Obrazloženje | Developer tim aplikacije ima uvid u sve aspekte same aplikacije te će moći vidjeti koliko korisnika koristi koju medicinsku uslugu.
 Način provjere | Član developer tima bi se trebao prijaviti u aplikaciju preko admin korisničkog imena i admin lozinke, nakon čega bi trebao vidjeti koju od ponuđenih medicinskih usluga ima svaki od korisnika. Također će moći vidjeti sam graf koji će prikazati koliko korisnika koristi koju medicinsku uslugu.
 Prioritet [1-5] | 2
@@ -136,13 +136,13 @@ U inicijalnoj verziji softvera bit će realizirani oni zahtjevi s najvećim prio
 * FZ-3 - Sustav će omogućiti odabir i pretplatu na jednu od ponuđenih zdravstvenih usluga te pregled na koju su uslugu točno pretplaćeni svakom autentificiranom pacijentu
 * FZ-4 - SSustav će omogućit odabir jednog od dostupnih i ugovorenih liječnika te mogućnost slanja zahtjeva za pregled svome liječniku svakome autentificiranom pacijentu
 * FZ-7 - Sustav će omogućiti uređivanje i pregledavanje svih zahtjeva za pregled na temelju rezultata nalaza i razgovora sa pacijentom svakom autentificiranom liječniku
-* FZ-8 - Sustav će omogućiti da ispis statističkih podatka korištenja pojedine medicinske usluge developer timu aplikacije 
+* FZ-8 - Sustav će omogućiti ispis statističkih podatka korištenja pojedine medicinske usluge developer timu aplikacije 
 
 <br>U narednim verzijama planirano je ostvarenje preostalih zahtjeva:
 
 * FZ-5 - Sustav će omogućiti pregled vlastitih zahtjeva za pregled, pregled medicinskih podataka, uključujući povijest bolesti, alergije, lijekove i laboratorijske nalaze svim autentificiranim pacijentima
 * FZ-6 - Sustav će omogućiti liječnicima da vide koga imaju za pacijenta te pregled njihovih osobnih i medicinskih podataka
-* FZ-9 - Sustav omogućuje ispis svih zahtjeva za pregled koje je pacijent napravio
+* FZ-9 - Sustav će omogućiti ispis svih zahtjeva za pregled koje je pacijent napravio
 
 # 4. Nefunkcionalni zahtjevi
 
