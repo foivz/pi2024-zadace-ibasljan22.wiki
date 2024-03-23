@@ -58,12 +58,20 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 Identifikator | FZ-1
 -|-
 Zahtjev | Sustav će omogućiti prijavu liječnicima i pacijentima
-Obrazloženje | Svaki liječnik koji prvi puta pristupa aplikaciji će dobiti iste podatke za prijavu u sustav. Nakon što se obavi prijava Liječnik odabire novo korisničko ime i vlastitu lozinku te unosi medicinske i osobne podatke. Svaki pacijent koji po prvi puta koristi aplikaciju će dobiti iste podatke za prijavu u aplikaciju. Nakon što tako obave prijavu morati će promijeniti svoje korisničko ime i lozinku te unijeti osobne i medicinske podatke. Nakon prijave ovisno o ulozi u kojoj se nalazi korisnik, softver će imati različite funkcije za pojedinačnu ulogu. Ako se korisnik prijavi kao pacijent tada će imati sve funkcije koje ima pacijent. Pregledavanje vlastite medicinske povijesti, određenu terapiju, rezultate vlastitih pretraga te stvaranje zahtjeva za pregled. Korisnik koji se prijavi kao pacijent će trebati unijeti podatke kao zdravstvena iskaznica, email za kontakt, broj telefona. Korisnik koji se prijavi kao liječnik opće medicine imat će sve funkcije koje ima liječnik opće medicine nekog pacijenta. Pripadajuće funkcije te uloge su pregled i uređivanje medicinske povijesti pacijenta, uređivanje terapije, rezultate pretraga. Liječnik će trebati unijeti svoj email, broj telefona, radno mjesto. Liječnik će moći vidjeti koliko osoba je njega odabralo, uređivati sam zahtjev za pregledom te će moći vidjeti mail svakog od svojih pacijenata i tako ih kontaktirati vezano uz savjetovanje.
-Način provjere | Upis ispravnih korisničkih podataka treba omogućiti prijavu u sustav te dalje se moraju unijeti novi podaci, novo korisničko ime i lozinka te osobni i medicinski podaci korisnika. Nakon toga se vrši ponovna prijava u sustav pomoću odabranog korisničkog imena i lozinke. Nakon uspješne prijave u sustav trebao bit biti omogućen daljni rad u sustavu, ovisno o korisniku koji se prijavljuje, pacijent ili liječnik opće medicine.
+Obrazloženje | Korisnik vrši prijavu u aplikaciju na temelju odabranog korisničkog imena i lozinke ili ako prvi puta obavlja prijavu u aplikaciju onda koristi zadane podatke koje aplikacija nudi ovisno o tome je li pacijent ili liječnik opće medicine. Nakon prijave preko vlastito odabranog korisničkog imena i lozinke korisnik će imati pristup određenim funkcijama aplikacije, ovisi o ulozi u kojoj se nalazi korisnik, softver će imati različite funkcije za pojedinačnu ulogu. Ako se korisnik prijavi kao pacijent tada će imati sve funkcije koje ima pacijent. Pregledavanje vlastite medicinske povijesti, određenu terapiju, rezultate vlastitih pretraga te stvaranje zahtjeva za pregled. Korisnik koji se prijavi kao liječnik opće medicine imat će sve funkcije koje ima liječnik opće medicine nekog pacijenta. Pripadajuće funkcije te uloge su pregled i uređivanje medicinske povijesti pacijenta, uređivanje terapije, rezultate pretraga. Liječnik će moći vidjeti koliko osoba je njega odabralo, uređivati sam zahtjev za pregledom te će moći vidjeti mail svakog od svojih pacijenata i tako ih kontaktirati vezano uz savjetovanje.
+Način provjere | Upis ispravnih samostalno odabranih korisničkih podataka treba omogućiti prijavu u aplikaciju. Nakon uspješne prijave u aplikaciju trebao bit biti omogućen daljni rad u aplikaciji, ovisno o korisniku koji se prijavljuje, pacijent ili liječnik opće medicine.
 Prioritet [1-5] | 1
 Izvor/Porijeklo | Developer tim aplikacije
 
 Identifikator | FZ-2
+-|-
+Zahtjev | Sustav će omogućiti mijenjanje korisničkog imena i lozinke te unos osobnih i medicinskih podataka pacijentima i liječnicima
+Obrazloženje | Svaki liječnik koji prvi puta pristupa aplikaciji će dobiti iste podatke za prijavu u sustav. Nakon što se obavi prijava liječnik odabire novo korisničko ime i vlastitu lozinku te unosi medicinske i osobne podatke (email, broj telefona, radno mjesto). Svaki pacijent koji po prvi puta koristi aplikaciju će dobiti iste podatke za prijavu u aplikaciju. Nakon što tako obave prijavu morati će odabrati novo korisničko ime i lozinku te unijeti osobne i medicinske podatke (zdravstvena iskaznica, email za kontakt, broj telefona). Nakon toga liječnik ili pacijent se ponovno prijavljuju u aplikaciju pomoću odabranih korisničkih imena i lozinki. Dalje će moći koristiti određene funkcije aplikacije ovisno o tome koju ulogu imaju, liječnik opće medicine ili pacijent.
+Način provjere | Upis već zadanih korisničkih podataka za ulogu pacijenta ili liječnika opće prakse treba omogućiti prijavu u aplikaciju te dalje se moraju unijeti novi podaci, novo korisničko ime i lozinka te osobni i medicinski podaci korisnika. Nakon toga se vrši ponovna prijava u aplikaciju pomoću odabranog korisničkog imena i lozinke. Nakon uspješne prijave u aplikaciju trebao bi biti omogućen daljni rad u aplikaciji, ovisno o korisniku koji se prijavljuje, pacijent ili liječnik opće medicine.
+Prioritet [1-5] | 1
+Izvor/Porijeklo | Developer tim aplikacije
+
+Identifikator | FZ-3
 -|-
 Zahtjev | Sustav će omogućiti odabir i pretplatu na jednu od ponuđenih zdravstvenih usluga te pregled na koju su uslugu točno pretplaćeni svakom autentificiranom pacijentu
 Obrazloženje | Pacijenti odmah čim se ulogiraju u aplikaciju imati će odmah prikazane ponuđene zdravstvene usluge. Pacijentima će biti omogućena fleksibilnost u odabiru paketa koji najbolje odgovaraju njihovim potrebama i financijskim mogućnostima.
@@ -71,7 +79,7 @@ Način provjere | Nakon što se pacijenti ulogiraju u aplikaciju trebaju odabrat
 Prioritet [1-5] | 2
 Izvor/Porijeklo | Developer tim aplikacije
 
-Identifikator | FZ-3
+Identifikator | FZ-4
 -|-
 Zahtjev | Sustav će omogućit odabir jednog od dostupnih i ugovorenih liječnika te mogućnost slanja zahtjeva za pregled svome liječniku  svakome autentificiranom pacijentu
 Obrazloženje | Nakon što se pacijent uspješno prijavi u aplikaciju na početnom ekranu će moći vidjeti svoje medicinske podatke, no isto tako će moći vidjeti listu liječnika na kojoj mora odabrati jednoga, a nakon odabira dobiva opciju za stvaranjem novog zahtjeva za pregled u kojem su sadržani medicinski podaci pacijenta.  
@@ -79,23 +87,23 @@ Način provjere | Treba se uspješno prijaviti u aplikaciju te bi se odmah na po
 Prioritet [1-5] | 1
 Izvor/Porijeklo | Developer tim aplikacije
 
-Identifikator | FZ-4
+Identifikator | FZ-5
 -|-
-Zahtjev | Sustav će omogućiti  pregled vlastitih zahtjeva za pregled, pregled medicinskih podataka, uključujući povijest bolesti, alergije, lijekove i laboratorijske nalaze svim autentificiranim pacijentima
+Zahtjev | Sustav će omogućiti pregled vlastitih zahtjeva za pregled, pregled medicinskih podataka, uključujući povijest bolesti, alergije, lijekove i laboratorijske nalaze svim autentificiranim pacijentima
 Obrazloženje | Pacijentima koji se uspješno prijave u aplikaciju pomoću korisničkog imena i lozinke će odmah na početnom ekranu moći vidjeti vlastito zdravstveno stanje uključujući povijest bolesti, alergije, lijekove i laboratorijske nalaze. Moći će vidjeti svoje zahtjeve za pregledom te u njima čitati preporuke, savjete svoga liječnika. 
 Način provjere | Trebalo bi se uspješno prijaviti u sustav sa korisničkim imenom i lozinkom nakon toga bi na početnom ekranu trebali vidjeti vlastito zdravstveno stanje uključujući povijest bolesti, alergije, lijekove, laboratorijske nalaze te vidjeti svoje zahtjeve za pregledom te u njima čitati preporuke, savjete svoga liječnika. 
 Prioritet [1-5] | 3
 Izvor/Porijeklo | Developer tim aplikacije
 
-Identifikator | FZ-5
+Identifikator | FZ-6
 -|-
 Zahtjev | Sustav će omogućiti liječnicima da vide koga imaju za pacijenta te pregled pacijentovih osobnih i medicinskih podataka 
 Obrazloženje | Nakon što se liječnik prijavi u aplikaciju pomoću korisničkog imena i vlastite lozinke na početnom zaslonu će vidjeti sve pacijenata koji su njega odabrali za svoga liječnika na aplikaciji, a ako odabere nekog od pacijenata onda će mu prikazati osobne i medicinske podatke samog pacijetna.  
 Način provjere | Liječnik bi se trebao uspješno prijaviti u aplikaciju te bi odmah na početnom zaslonu trebao vidjeti sve svoje pacijente, a kada bi kliknuo na jednog od njih onda bi mu se trebali prikazati osobni i medicinski podaci toga pacijenta.
-Prioritet [1-5] | 2
+Prioritet [1-5] | 3
 Izvor/Porijeklo | Developer tim aplikacije
 
-Identifikator | FZ-6
+Identifikator | FZ-7
 -|-
 Zahtjev | Sustav će omogućiti uređivanje i pregledavanje svih zahtjeva za pregled na temelju rezultata nalaza i razgovora sa pacijentom svakom autentificiranom liječniku
 Obrazloženje | Liječnici će imati uvid u zahtjev za pregled koji dobije od pacijenta. Moći će uređivati i pisati vlastite bilješke, preporuke na temelju nalaza, pretraga i razgovora sa pacijentom.
@@ -104,7 +112,7 @@ Prioritet [1-5] | 1
 Izvor/Porijeklo | Developer tim aplikacije
 
 
-Identifikator | FZ-7
+Identifikator | FZ-8
 -|-
 Zahtjev | Sustav će omogućiti da ispis statističkih podatka korištenja pojedine medicinske usluge developer timu aplikacije
 Obrazloženje | Developer tim aplikacije ima uvid u sve aspekte same aplikacije te će moći vidjeti koliko korisnika koristi koju medicinsku uslugu.
@@ -112,7 +120,7 @@ Način provjere | Član developer tima bi se trebao prijaviti u aplikaciju preko
 Prioritet [1-5] | 2
 Izvor/Porijeklo | Developer tim aplikacije
 
-Identifikator | FZ-8
+Identifikator | FZ-9
 -|-
 Zahtjev | Sustav omogućuje ispis svih zahtjeva za pregled koje je pacijent napravio
 Obrazloženje | Pacijent nakon što se uspješno prijavi u aplikaciju će na početnom zaslonu moći vidjeti svoje zahjtebe za pregledom te će imati mogućnost ispisa svih svojih zahjteva za pregled pritiskom gumba "ispis" pokraj svakog zahtjeva.
@@ -124,16 +132,17 @@ Izvor/Porijeklo | Developer tim aplikacije
 U inicijalnoj verziji softvera bit će realizirani oni zahtjevi s najvećim prioritetom, a to su:
 
 * FZ-1 - Sustav će omogućiti prijavu liječnicima i pacijentima
-* FZ-2 - Sustav će omogućiti pacijentima odabir i pretplatu na jednu od ponuđenih zdravstvenih usluga, pregled na koju su uslugu točno pretplaćeni
-* FZ-3 - Sustav će omogućit pacijentima odabir jednog od dostupnih i ugovorenih liječnika te mogućnost slanja zahtjeva za pregled svome liječniku
-* FZ-5 - Sustav će omogućiti liječnicima da vide koga imaju za pacijenta te pregled njihovih osobnih i medicinskih podataka
-* FZ-6 - Sustav će omogućiti liječnicima da uređuju i pregledavaju sve zahtjeve za pregled na temelju rezultata nalaza i razgovora sa pacijentom
-* FZ-7 - Sustav će omogućiti developer timu aplikacije da ispišu statističke podatke korištenja pojedine medicinske usluge 
+* FZ-2 - Sustav će omogućiti mijenjanje korisničkog imena i lozinke te unos osobnih i medicinskih podataka pacijentima i liječnicima
+* FZ-3 - Sustav će omogućiti odabir i pretplatu na jednu od ponuđenih zdravstvenih usluga te pregled na koju su uslugu točno pretplaćeni svakom autentificiranom pacijentu
+* FZ-4 - SSustav će omogućit odabir jednog od dostupnih i ugovorenih liječnika te mogućnost slanja zahtjeva za pregled svome liječniku svakome autentificiranom pacijentu
+* FZ-7 - Sustav će omogućiti uređivanje i pregledavanje svih zahtjeva za pregled na temelju rezultata nalaza i razgovora sa pacijentom svakom autentificiranom liječniku
+* FZ-8 - Sustav će omogućiti da ispis statističkih podatka korištenja pojedine medicinske usluge developer timu aplikacije 
 
 <br>U narednim verzijama planirano je ostvarenje preostalih zahtjeva:
 
-* FZ-4 - Sustav će omogućiti pacijentima pregled vlastitih zahtjeva za pregled, pregled medicinskih podataka, uključujući povijest bolesti, alergije, lijekove i laboratorijske nalaze
-* FZ-8 - Sustav omogućuje ispis svih zahtjeva za pregled koje je pacijent napravio
+* FZ-5 - Sustav će omogućiti pregled vlastitih zahtjeva za pregled, pregled medicinskih podataka, uključujući povijest bolesti, alergije, lijekove i laboratorijske nalaze svim autentificiranim pacijentima
+* FZ-6 - Sustav će omogućiti liječnicima da vide koga imaju za pacijenta te pregled njihovih osobnih i medicinskih podataka
+* FZ-9 - Sustav omogućuje ispis svih zahtjeva za pregled koje je pacijent napravio
 
 # 4. Nefunkcionalni zahtjevi
 
@@ -152,14 +161,14 @@ Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
 
 [![FZ-1](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/15b6878c1a3a7b3a77804390f05c88d8.png)](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/15b6878c1a3a7b3a77804390f05c88d8.png)
 
-[![FZ-2](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/9ee31cda1c3df6b601ae5163dec06c7e.png)](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/9ee31cda1c3df6b601ae5163dec06c7e.png)
+[![FZ-3](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/9ee31cda1c3df6b601ae5163dec06c7e.png)](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/9ee31cda1c3df6b601ae5163dec06c7e.png)
 
-[![FZ-3](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/00a4d1e9e382292ca898717815584f92.png)](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/00a4d1e9e382292ca898717815584f92.png)
+[![FZ-4](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/00a4d1e9e382292ca898717815584f92.png)](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/00a4d1e9e382292ca898717815584f92.png)
 
-[![FZ-4](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/d9eff1f4f17af8a7402fad1e77bdf07f.png)](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/d9eff1f4f17af8a7402fad1e77bdf07f.png)
+[![FZ-5](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/d9eff1f4f17af8a7402fad1e77bdf07f.png)](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/d9eff1f4f17af8a7402fad1e77bdf07f.png)
 
-[![FZ-5](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/aee9c4eda0d9b7908e0c50ea06986c74.png)](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/aee9c4eda0d9b7908e0c50ea06986c74.png)
+[![FZ-6](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/aee9c4eda0d9b7908e0c50ea06986c74.png)](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/aee9c4eda0d9b7908e0c50ea06986c74.png)
 
 [![FZ-6](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/f5ae30627d511cb078a073eab1bcd3ef.png)](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/f5ae30627d511cb078a073eab1bcd3ef.png)
 
-[![FZ-7](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/4e99494bb0d9ea8f042276469de06e74.png)](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/4e99494bb0d9ea8f042276469de06e74.png)
+[![FZ-8](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/4e99494bb0d9ea8f042276469de06e74.png)](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/4e99494bb0d9ea8f042276469de06e74.png)
