@@ -63,6 +63,8 @@ Način provjere | Upis ispravnih samostalno odabranih korisničkih podataka treb
 Prioritet [1-5] | 1
 Izvor/Porijeklo | Developer tim aplikacije
 
+[![FZ-1](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/15b6878c1a3a7b3a77804390f05c88d8.png)](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/15b6878c1a3a7b3a77804390f05c88d8.png)
+
 Identifikator | FZ-2
 -|-
 Zahtjev | Sustav će omogućiti unos novog korisničkog imena i lozinke te unos osobnih i medicinskih podataka pacijentima i liječnicima
@@ -79,6 +81,8 @@ Način provjere | Nakon što se pacijenti ulogiraju u aplikaciju pomoću vlastit
 Prioritet [1-5] | 2
 Izvor/Porijeklo | Developer tim aplikacije
 
+[![FZ-3](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/9ee31cda1c3df6b601ae5163dec06c7e.png)](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/9ee31cda1c3df6b601ae5163dec06c7e.png)
+
 Identifikator | FZ-4
 -|-
 Zahtjev | Sustav će omogućit odabir jednog od dostupnih i ugovorenih liječnika svakome autentificiranom pacijentu
@@ -86,6 +90,8 @@ Obrazloženje | Nakon što se pacijent uspješno prijavi u aplikaciju te obavi p
 Način provjere | Nakon što se pacijent uspješno prijavi u aplikaciju preko vlastitog korisničkog imena i lozinke te odabere i obavi plaćanje jedne od usluga trebao bi moći vidjeti listu svih dostupnih i ugovorenih liječnika. Nakon što pacijent odabere svoga liječnika trebao bi moći stvarati i slati zahtjeve tome liječniku. 
 Prioritet [1-5] | 1
 Izvor/Porijeklo | Developer tim aplikacije
+
+[![FZ-4](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/00a4d1e9e382292ca898717815584f92.png)](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/00a4d1e9e382292ca898717815584f92.png)
 
 Identifikator | FZ-5
 -|-
@@ -95,6 +101,8 @@ Način provjere | Nakon uspješne prijave pacijenta preko vlastitog korisničkog
 Prioritet [1-5] | 2
 Izvor/Porijeklo | Developer tim aplikacije
 
+[![FZ-5](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/46bf1d390cdc2645f7192c916e177f03.png)](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/46bf1d390cdc2645f7192c916e177f03.png)
+
 Identifikator | FZ-6
 -|-
 Zahtjev | Sustav će omogućiti pregled liste zahtjeva za pregled svakom autentificiranom liječniku
@@ -102,6 +110,8 @@ Obrazloženje | Liječnik kada se uspješno prijavi u aplikaciju će odmah na ek
 Način provjere | Nakon što se liječnik uspješno prijavi u aplikaciju pomoću odabranog korisničkog imena i lozinke trebao bi odmah na ekranu imati pregled svih zahtjeva koje je dobio od svojih pacijenata.
 Prioritet [1-5] | 3
 Izvor/Porijeklo | Developer tim aplikacije
+
+[![FZ-6](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/b69995f59c50dc7d0f93745c46f5245f.png)](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/b69995f59c50dc7d0f93745c46f5245f.png)
 
 Identifikator | FZ-7
 -|-
@@ -111,6 +121,7 @@ Način provjere | Nakon što se liječnik uspješno prijavi u aplikaciju preko v
 Prioritet [1-5] | 1
 Izvor/Porijeklo | Developer tim aplikacije
 
+[![FZ-7](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/617d64d1915a38bc3cabc26846e31980.png)](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/617d64d1915a38bc3cabc26846e31980.png)
 
 Identifikator | FZ-8
 -|-
@@ -140,8 +151,8 @@ U inicijalnoj verziji softvera bit će realizirani oni zahtjevi s najvećim prio
 
 <br>U narednim verzijama planirano je ostvarenje preostalih zahtjeva:
 
-* FZ-8 - Sustav će omogućiti pregled statističkih podatka korištenja pojedine medicinske usluge developer timu aplikacije
 * FZ-6 - Sustav će omogućiti pregled liste zahtjeva za pregled svakom autentificiranom liječniku
+* FZ-8 - Sustav će omogućiti pregled statističkih podatka korištenja pojedine medicinske usluge developer timu aplikacije
 * FZ-9 - Sustav će omogućiti pregled svih zahtjeva za pregled koje je napravio pacijent  
 
 # 4. Nefunkcionalni zahtjevi
@@ -165,8 +176,8 @@ Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
 
 [![FZ-4](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/00a4d1e9e382292ca898717815584f92.png)](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/00a4d1e9e382292ca898717815584f92.png)
 
-[![FZ-5](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/d9eff1f4f17af8a7402fad1e77bdf07f.png)](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/d9eff1f4f17af8a7402fad1e77bdf07f.png)
+[![FZ-5](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/46bf1d390cdc2645f7192c916e177f03.png)](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/46bf1d390cdc2645f7192c916e177f03.png)
 
-[![FZ-6](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/aee9c4eda0d9b7908e0c50ea06986c74.png)](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/aee9c4eda0d9b7908e0c50ea06986c74.png)
+[![FZ-6](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/b69995f59c50dc7d0f93745c46f5245f.png)](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/b69995f59c50dc7d0f93745c46f5245f.png)
 
-[![FZ-8](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/4e99494bb0d9ea8f042276469de06e74.png)](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/4e99494bb0d9ea8f042276469de06e74.png)
+[![FZ-7](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/617d64d1915a38bc3cabc26846e31980.png)](https://github.com/foivz/pi2024-zadace-ibasljan22/blob/master/Documentation/617d64d1915a38bc3cabc26846e31980.png)
